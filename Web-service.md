@@ -1,12 +1,12 @@
 # Web service
-To update the grades from an external system, a web service is needed. This web service must include the function `mod_assignexternal_update_grade`.
+To update the grades from an external system, a web service is needed. This web service must include the function `mod_externalassignment_update_grade`.
 
 ## Request
 The external system sends an HTTP-POST-Request to the RESTful web service.
 
 ### URL
 To call the web service you need the security token from Moodle (see https://docs.moodle.org/403/en/Web_services).
-`https://YOURMOODLE.TLD/webservice/rest/server.php/?wstoken=TOKEN&wsfunction='mod_assignexternal_update_grade`
+`https://YOURMOODLE.TLD/webservice/rest/server.php/?wstoken=TOKEN&wsfunction='mod_externalassignment_update_grade`
 
 ### Data
 The external system sends the data as a JSON-object in the body of the POST-request.

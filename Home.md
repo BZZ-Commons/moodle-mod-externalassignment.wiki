@@ -1,7 +1,7 @@
 # External Assignment module for Moodle
 ## Documentation 
 
-  - [Overview](../../blob/main/README.md)
+  - [Overview](https://github.com/BZZ-Commons/moodle-mod-externalassignment/blob/main/README.md)
   - [[Settings|Settings]]
   - [[Web service|Web service]]
 

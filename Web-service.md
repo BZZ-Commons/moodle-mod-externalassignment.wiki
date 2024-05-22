@@ -24,7 +24,7 @@ The points the user has achieved for this assignment.
 The maximum number of points that can be achieved.
 
 #### feedback: String
-The feedback from the external assignment in HTML-code. You **must** [URL Encode](https://www.w3schools.com/tags/ref_urlencode.ASP) the feedback.
+The feedback from the external assignment in plain text or [Moodle-Markdown](https://docs.moodle.org/404/en/Markdown). You **must** [URL Encode](https://www.w3schools.com/tags/ref_urlencode.ASP) the feedback.
 
 ## Response
 Unless an internal server error occurs the webservice always responds with HTTP-Statuscode 200.

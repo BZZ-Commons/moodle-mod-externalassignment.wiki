@@ -14,7 +14,7 @@ The link for your students to the assignment in the external system.
 
 ### Always show link
 If this option is set, the link will always be displayed on the course page and the page for this activity.
-If this option is **not** set, the link will only be displayed when the Allow Submissions From time is reached.
+If this option is **not** set, the link will only be displayed when the *Allow submissions from* time is reached.
 
 ### Description
 The description of this assignment.
@@ -29,9 +29,11 @@ Controls the display of the link and description if "always show link" or "alway
 
 ### Due date
 If the external system calls the web service to update a grade after this date, it will be marked as **late**.
+_This feature is still work-in-progress_
 
 ### Cut-off date
 If the external system calls the web service to update a grade after this date, it will be ignored and the grade/feedback will remain unchanged.
+_This feature is still work-in-progress_
 
 ## Grade
 The _total grade_ for a student is the sum of the external grade and the manual grade.

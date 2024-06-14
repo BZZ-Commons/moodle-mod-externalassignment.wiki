@@ -1,32 +1,32 @@
-# Web service
-To update the grades from an external system, a web service is needed. This web service must include the function `mod_externalassignment_update_grade`.
+# Web Service
+To update grades from an external system, a web service is required. This web service must contain the function `mod_externalassignment_update_grade`.
 
 ## Request
-The external system sends an HTTP-POST-Request to the RESTful web service.
+The external system sends an HTTP POST request to the RESTful web service.
 
 ### URL
-To call the web service you need the security token from Moodle (see https://docs.moodle.org/403/en/Web_services).
-`https://YOURMOODLE.TLD/webservice/rest/server.php/?wstoken=TOKEN&wsfunction='mod_externalassignment_update_grade`
+To call the web service you will need the Moodle security token (see https://docs.moodle.org/403/en/Web_services).
+`https://YOURMOODLE.TLD/webservice/rest/server.php/?wstoken=TOKEN&wsfunction='mod_externalassignment_update_grade`.
 
 ### Data
-The external system sends the data as a JSON-object in the body of the POST-request.
+The external system sends the data as a JSON object in the body of the POST request.
 
-#### assignment_name: String
-The assignment_name is used to search for the external assignment in Moodle. If no assignment is found a warning message is shown.
+#### assignment_name: string
+The assignment_name is used to search for the external assignment in Moodle. If no assignment is found, a warning will be displayed.
 
 #### user_name: String
-The user_name is used to search for the Moodle user. If no user with this username is found, a warning message is shown.
+The user_name is used to search for the Moodle user. If no user with this username is found, a warning message will be displayed.
 
 #### points: Floating point
-The points the user has achieved for this assignment.
+The number of points the user has earned for this assignment.
 
 #### max: Floating point
-The maximum number of points that can be achieved.
+The maximum number of points that can be earned.
 
 #### feedback: String
-The feedback from the external assignment in plain text or [Moodle-Markdown](https://docs.moodle.org/404/en/Markdown). You **must** [URL Encode](https://www.w3schools.com/tags/ref_urlencode.ASP) the feedback.
+The feedback from the external assignment in plain text or [Moodle markdown](https://docs.moodle.org/404/en/Markdown). You **must** [URL Encode](https://www.w3schools.com/tags/ref_urlencode.ASP) the feedback.
 
 ## Response
-Unless an internal server error occurs the webservice always responds with HTTP-Statuscode 200.
+Unless an internal server error occurs, the web service will always respond with HTTP status code 200.
 
-Warning messages will be included in the response as a JSON-array.
+Warnings are included in the response as a JSON array.

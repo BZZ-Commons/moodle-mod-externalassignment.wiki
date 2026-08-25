@@ -1,6 +1,7 @@
 
 # GitHub Classroom as external system (deprecated)
-_GitHub Classroom is no longer available. Our school has transitioned to Classroom50 for our programming assignments_
+**_GitHub Classroom is no longer available. Our school has transitioned to Classroom50 for our programming assignments_**
+
 Our school uses GitHub Classroom (see also https://classroom.github.com/videos) as an external system for Python programming assignments. This page shows our setup and workflow.
 
 ## 1. User profile in Moodle
